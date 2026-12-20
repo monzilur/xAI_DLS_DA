@@ -370,3 +370,15 @@ If you use this computational framework in your research, please acknowledge thi
 ## Project Status
 
 Research code under development. The framework is intended for computational neuroscience research and methodological exploration.
+
+## License
+
+Copyright (C) 2026 Monzilur Rahman.
+
+This project is licensed under the GNU General Public License
+version 2.0 (GPL-2.0-only).
+
+You are free to use, modify, and redistribute this software
+under the terms of the licence.
+
+See the [LICENSE](LICENSE) file for full details.
